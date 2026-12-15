@@ -45,15 +45,15 @@ The sample shows a practical upload-processing workflow that can be used for pro
 3. Go to the `UploaderServer` folder, where the `UploaderServer.csproj` file is located.
 4. Restore project dependencies:
 
-   ```bash
-   dotnet restore
-   ```
+```bash
+dotnet restore
+```
 
 5. Run the application:
 
-   ```bash
-   dotnet run
-   ```
+```bash
+dotnet run
+```
 
 6. Open the URL displayed in the terminal after the application starts.
 
